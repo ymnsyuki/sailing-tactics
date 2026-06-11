@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ディンギー戦術ナビ | 戦術クイズ</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html">⛵ ディンギー戦術ナビ</a>
+    <nav>
+      <a href="index.html">クイズ</a>
+      <a href="textbook.html">教科書目次</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <div class="quiz-hero">
+    <h1>戦術クイズ</h1>
+    <p>ランダムに出題される問題に答えて、ディンギーレースの戦術を身につけよう。</p>
+  </div>
+
+  <div class="quiz-toolbar">
+    <label>出題範囲：
+      <select id="chapter-filter">
+        <option value="all">すべての章</option>
+      </select>
+    </label>
+    <span class="quiz-score" id="quiz-score"></span>
+  </div>
+
+  <div class="quiz-card" id="quiz-card">
+    <p class="quiz-empty">問題を読み込んでいます…</p>
+  </div>
+
+  <div class="top-links">
+    <a class="top-link-card" href="textbook.html">
+      <span class="title">📚 教科書を読む</span>
+      <span class="desc">基礎からルールまで、章別にじっくり学ぶ</span>
+    </a>
+    <a class="top-link-card" href="chapters/ch2.html">
+      <span class="title">🚩 まずはスタートから</span>
+      <span class="desc">レースの半分はスタートで決まる。第2章へ</span>
+    </a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">ディンギー戦術ナビ — セーリング戦術学習サイト</div>
+</footer>
+
+<script src="data/q_ch1.js"></script>
+<script src="data/q_ch2.js"></script>
+<script src="data/q_ch3.js"></script>
+<script src="data/q_ch4.js"></script>
+<script src="data/q_ch5.js"></script>
+<script src="data/q_ch6.js"></script>
+<script src="data/q_ch7.js"></script>
+<script src="data/q_ch8.js"></script>
+<script src="js/quiz.js"></script>
+</body>
+</html>
